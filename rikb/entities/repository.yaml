@@ -1,0 +1,22 @@
+---
+id: REPO-001
+type: repository
+name: gcp-static-website
+purpose: The README introduction mentions labs, Google Cloud, deployment, Terraform.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 6
+  HTML: 2
+  Markdown: 1
+source_commit: b4e2d48a6bda6337a61d1df0ef32f331df85069e
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

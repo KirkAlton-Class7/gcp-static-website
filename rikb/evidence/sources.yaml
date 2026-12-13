@@ -1,0 +1,28 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: b4e2d48a6bda6337a61d1df0ef32f331df85069e
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: b4e2d48a6bda6337a61d1df0ef32f331df85069e
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: 4e5bb577fec22af052aa432c992985d87d53cde6
+  - id: SRC-003
+    type: infrastructure
+    version_or_commit: b4e2d48a6bda6337a61d1df0ef32f331df85069e
+    related_evidence:
+      - EVID-003
+    repo_relative_path: terraform/variables.tf
+    git_blob: 84ca73576b1269fd6852bc7cc9491b6aacd8eba3
+  - id: SRC-004
+    type: infrastructure
+    version_or_commit: b4e2d48a6bda6337a61d1df0ef32f331df85069e
+    related_evidence:
+      - EVID-004
+    repo_relative_path: terraform/locals.tf
+    git_blob: bb3aaa38c0657691c11a984e9dc0907f78d4527b
